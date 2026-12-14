@@ -1,0 +1,9 @@
+,value
+n,1557.0
+r2_cluster_only,0.5242
+r2_brand_only,0.5882
+r2_cluster_plus_brand,0.7886
+r2_with_interaction,0.8274
+unique_cluster,0.2004
+unique_brand,0.2644
+shared,0.3237

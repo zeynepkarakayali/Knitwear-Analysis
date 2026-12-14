@@ -1,0 +1,9 @@
+cluster,n_fast,n_mid_premium,median_fast,median_mid_premium,ratio_mid_premium_vs_fast,cliffs_delta,p,p_BH
+Polyester-led,201,2,49.9,114.95,,,,
+Polyester–acrylic,354,11,49.99,39.9,0.7982,-0.7925,0.0,0.0
+Acrylic-led,123,12,69.9,49.9,0.7139,-0.4986,0.0043,0.0043
+Viscose blend,217,13,59.9,139.0,2.3205,0.854,0.0,0.0
+Cotton-led,124,75,59.99,100.0,1.6669,0.4849,0.0,0.0
+Mohair–wool blend,37,49,84.99,130.0,1.5296,0.8599,0.0,0.0
+Wool,119,142,89.99,149.0,1.6557,0.582,0.0,0.0
+Cashmere,22,56,209.99,369.5,1.7596,0.6404,0.0,0.0

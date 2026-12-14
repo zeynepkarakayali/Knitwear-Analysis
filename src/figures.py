@@ -565,3 +565,7 @@ ALL_FIGURES = {
     "fig14_q2_fibre_boxplots_by_brand": (lambda m, vr: fibre_boxplots_by_brand(m), False),
     "fig15_q2_fibre_boxplots_combined": (lambda m, vr: fibre_boxplots_combined(m), False),
 }
+
+
+from .cluster_figures import CLUSTER_FIGURES  # noqa: E402
+ALL_FIGURES.update(CLUSTER_FIGURES)

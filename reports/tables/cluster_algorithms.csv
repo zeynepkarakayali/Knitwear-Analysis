@@ -1,0 +1,13 @@
+algorithm,k,silhouette,smallest_cluster,boot_ari_mean,boot_ari_p05
+k-means,5,0.4636,76,0.9787,0.9742
+k-means,8,0.4678,78,0.9674,0.9441
+k-means,10,0.4809,65,0.9535,0.8739
+Ward,5,0.448,71,0.87,0.7353
+Ward,8,0.4555,64,0.8647,0.8237
+Ward,10,0.4711,47,0.8334,0.7767
+average linkage,5,0.4522,71,0.8368,0.6627
+average linkage,8,0.444,6,0.8957,0.8775
+average linkage,10,0.4353,2,0.8953,0.8762
+Gaussian mixture (diag.),5,0.3231,91,0.544,0.4471
+Gaussian mixture (diag.),8,0.1975,66,0.4523,0.3715
+Gaussian mixture (diag.),10,0.327,49,0.6315,0.5629

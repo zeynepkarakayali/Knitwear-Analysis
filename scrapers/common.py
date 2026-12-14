@@ -11,8 +11,8 @@ from urllib.parse import urlparse
 
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]     # proje kökü
-RAW = ROOT / "data" / "raw"                    # data/raw/<marka>/
+ROOT = Path(__file__).resolve().parents[1]     # project root
+RAW = ROOT / "data" / "raw"                    # data/raw/<brand>/
 MERGED = ROOT / "data" / "merged"              # models.csv, variants.csv, fibres.csv
 
 BRANDS = ('zara', 'mango', 'hm', 'shein', 'uniqlo', 'cos', 'massimodutti', 'stories', 'bershka')  # module names, selected with --brand
